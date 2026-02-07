@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-foreground min-h-screen;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+.glass-panel {
+  @apply bg-glass/60 border border-white/10 backdrop-blur-glass shadow-glow;
+}
+
+.neon-border {
+  box-shadow: 0 0 16px rgba(94, 245, 255, 0.35);
+}
+
+.futuristic-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(94, 245, 255, 0.15) 1px, transparent 0);
+  background-size: 22px 22px;
+}
